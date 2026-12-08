@@ -156,7 +156,7 @@ class GitHubUserNotFoundError extends Error {
   }
   
   async function main() {
-    const reporter1 = new GitHubReporter("octocat");
+    const reporter1 = new GitHubReporter("hermelatilahun17");
     const reporter2 = new GitHubReporter("torvalds");
   
     console.log("Starting GitHub profile reports...\n");
